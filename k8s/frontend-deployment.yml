@@ -15,7 +15,8 @@ spec:
     spec:
       containers:
         - name: cronvault-frontend
-          image: vir0245/cronvault-frontend:v2
+          image: vir0245/cronvault-frontend
+          imagePullPolicy: IfNotPresent
           ports:
             - containerPort: 80
           resources:
